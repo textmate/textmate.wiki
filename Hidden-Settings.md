@@ -22,7 +22,8 @@ You can change these with the [`defaults`](http://developer.apple.com/documentat
 | `disableTypingPairs`                | When you type an opening brace, parenthesis, quote character, or similar, TextMate will insert the closing character. | boolean |
 | `disableFolderStateRestore`         | When opening a folder TextMate will restore open tabs and file browser state from the last time you had this folder open. | boolean |
 | `disableAntiAlias`                  | Disable font anti-alias. | boolean |
-| `disablePersistentClipboardHistory` | By default TextMate stores clipboard history in `~/Library/Application Support/TextMate/ClipboardHistory.db`. | boolean |
+| `disablePersistentClipboardHistory` | Don’t store clipboard history in `~/Library/Application Support/TextMate/ClipboardHistory.db`. | boolean |
+| `disableTabAutoClose`               | Don’t close excess tabs when the tab bar overflows. | boolean |
 | `fileBrowserOpenAnimationDisabled`  | This is for the zoom animation shown when opening items via TextMate’s file browser. | boolean |
 | `alwaysFindInDocument `             | Set this if you want <kbd>⌘F</kbd> to always set the “in” pop-up to “document” (by default it searches “selection” when there is a multi-line selection. | boolean |
 | `fileBrowserStyle`                  | Set this key to `SourceList` if you want TextMate’s file browser to use the “source list” style as seen in Finder’s sidebar. | string |
