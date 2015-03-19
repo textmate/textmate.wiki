@@ -1,20 +1,41 @@
 By default, TextMate writes errors to the standard error (STDERR) file descriptor.
 
-Unfortunately, this means that it is no longer visible anywhere (AFAIK) unless you run TextMate from a terminal, e.g.:
+Unfortunately, this means that it is not visible anywhere, unless you are running TextMate from a terminal (i.e., `/path/to/TextMate.app/Contents/MacOS/TextMate`).  
 
-    /path/to/TextMate.app/Contents/MacOS/TextMate
+----
+__* * FIXME * *__: *What about `mate`?*
 
-To redirect logging, you can set the `LOG_PATH` environment variable (prior to launching TextMate), which will make TextMate create `TextMate.log` in the location given.
+----
 
-The easiest way to do this is:
+## How To Redirect Logging to a File
 
-1. Run the following in a terminal:
+To redirect logging, set the `LOG_PATH` environment variable before launching TextMate.  TextMate will then create `TextMate.log` in the `LOG_PATH` location.
 
-        `launchctl setenv LOG_PATH "$HOME/Library/Logs"`
-2. Then (re-)launch TextMate. 
+It’s easy:
 
-Possibly running the following additional command in your terminal:
+1. In a terminal, run:
+   ```
+   launchctl setenv LOG_PATH "$HOME/Library/Logs"
+   ```
 
-    tail -f ~/Library/Logs/TextMate.log
+2. Launch TextMate.
+   
 
-**Note** that each time you launch TextMate, the log file is re-created (so output from previous sessions is lost).
+That’s it!
+
+<br>
+
+
+### Verification
+
+If you want to verify, run this in your terminal:
+
+```
+tail -f ~/Library/Logs/TextMate.log
+```
+
+----
+
+**NOTE:** _Each time you launch TextMate, the log file is recreated. Thus, output from previous sessions is lost._
+
+----
