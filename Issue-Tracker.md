@@ -1,6 +1,11 @@
 # Issue Tracker
 
-**As of this writing, the Issue Tracker is not public, see <http://macromates.com/support> for how to get support or report issues.**
+----
+
+**As of this writing, the Issue Tracker is not public.<br>
+See http://macromates.com/support to contact support or report an issue.**
+
+----
 
 ## Bug Reports
 
