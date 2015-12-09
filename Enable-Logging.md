@@ -1,11 +1,6 @@
 By default, TextMate writes errors to the standard error (STDERR) file descriptor.
 
-Unfortunately, this means that it is not visible anywhere, unless you are running TextMate from a terminal (i.e., `/path/to/TextMate.app/Contents/MacOS/TextMate`).  
-
-----
-__* * FIXME * *__: *What about `mate`?*
-
-----
+Unfortunately, this means that it is not visible anywhere, unless you are running TextMate from a terminal (i.e., `/path/to/TextMate.app/Contents/MacOS/TextMate`, NOT just `mate`).  
 
 ## How To Redirect Logging to a File
 
