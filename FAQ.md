@@ -19,7 +19,7 @@ When determining what constitutes a word, the `characterClass` setting is first 
 
 You can set `wordCharacters` by creating a new settings item in the bundle editor with the value:
 
-    { wordCharacters = «value»; }
+    { wordCharacters = `«value»`; }
 
 The `«value»` is a string of which characters should be considered word characters; these are *in addition to* those already defined as word characters. If you wish, you can set the scope selector to limit the scope in which the characters should be considered a word character. 
 
