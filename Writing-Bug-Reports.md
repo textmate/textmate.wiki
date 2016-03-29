@@ -1,7 +1,3 @@
-_Bug Hunting is an expensive choir_
-
-For each bug found we will reimburse $XX.XX.
-
 _Before reporting a bug try first [[reverting to defaults]]_
 
 A bug report should contain these 4 things:
