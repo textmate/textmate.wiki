@@ -34,6 +34,7 @@ You can change these with the [`defaults`](http://developer.apple.com/documentat
 | `lineNumberFontName`                | Allows the use of a different font for the line number display. | string |
 | `lineNumberScaleFactor`             | Allows shrinking of the line number display, defaults to 0.8 | float or integer |
 | `showFavoritesInsteadOfUntitled`    | Show Recent Projects/Favorites window on startup and re-activation (instead of having an untitled window created), defaults to false. | boolean |
+| `enableLoopFilterList`              | In the chooser lists (fuzzy file finder, bundle item chooser, and symbol list) it is now possible to make the selection loop around, that is, move from first to last item with arrow up, etc. Defaults to false. | boolean |
 
 For the integer and float keys, you **must** use `-float` or `-integer` when setting the value.
 
