@@ -37,6 +37,7 @@ You can change these with the [`defaults`](http://developer.apple.com/documentat
 | `enableLoopFilterList`              | In the chooser lists (fuzzy file finder, bundle item chooser, and symbol list) it is now possible to make the selection loop around, that is, move from first to last item with arrow up, etc. Defaults to false. | boolean |
 | `tabItemMinWidth`                   | Minimum tab width, defaults to 120. | integer |
 | `tabItemMaxWidth`                   | Maximum tab width, defaults to 250. | integer |
+| `tabItemLineBreakStyle`             | Tab truncation style, defaults to 5. Possible values:<br><br>2 = Simply clip<br>3 = Truncate at head of line: "...wxyz"<br>4 = Truncate at tail of line: "abcd..."<br>5 = Truncate middle of line:  "ab...yz" | integer |
 
 For the integer and float keys, you **must** use `-float` or `-integer` when setting the value.
 
