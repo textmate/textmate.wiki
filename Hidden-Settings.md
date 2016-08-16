@@ -32,6 +32,7 @@ You can change these with the [`defaults`](http://developer.apple.com/documentat
 | `fontLeadingDelta`                  | Increase/decrease TextMate’s default line lead   | float or integer |
 | `environmentWhitelist`              | Colon-separated list of environment variables that TextMate should pass to a child process. Items with an asterisk are treated as a glob. You can use `$default` for the default whitelist. Example: `$default:MANPATH:*EDITOR`. TextMate sets up `HOME`, `PATH`, `TMPDIR`, `LOGNAME`, and `USER`. If you whitelist any of these, then the variable (if set) will inherit from the parent process instead. | string |
 | `lineNumberFontName`                | Allows the use of a different font for the line number display. | string |
+| `lineNumberScaleFactor`             | Allows shrinking of the line number display, defaults to 0.8 | float or integer |
 
 For the integer and float keys, you **must** use `-float` or `-integer` when setting the value.
 
