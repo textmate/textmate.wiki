@@ -15,6 +15,7 @@ The following is a quick list of issues that should be doable without too much f
 * Our handling of `kSelectionExtendToWordOrTypingPair` does not account for identical typing pairs (like quotes). This could likely be done by looking if left/right of the typing pair is whitespace, and/or which side of the typing pair has the “deepest” scope (similar to _Select Scope_).
 * File Browser: When renaming an item with hidden extension but using escape to abort the rename, the row value is not updated to show the display name (without extension).
 * There is a `volume::settings` that reads from user defaults. This should be changed to use the `settings_t` system (i.e. `.tm_properties`), ideally with “migration code” for anyone who has disabled extended attributes for a volume.
+* Improve visualization of search results in the HTML output windows (there might be API for this).
 
 An older item (still somewhat relevant):
 
