@@ -1,11 +1,11 @@
 The following is a quick list of issues that should be doable without too much familiarity with the codebase and which do not require “design discussions” per se (in random order):
 
 * The `BundlesPreferences.mm` source is currently using the `BundlesManager` singleton as storage for its progress strings. It should instead use a local dictionary or similar for this.
-* Our key equivalent strings should support symbolic names from `NSEvent.h` (like Apple do). This could likely be handled in `ns::normalize_event_string` though it might also be nice to use the symbol names when generating event strings.
+* Our key equivalent string format should support symbolic names from `NSEvent.h` (like Apple do). This could likely be handled in `ns::normalize_event_string` though it might also be nice to use the symbolic names when generating event strings (which are stored in bundle items).
 * Find Window: The ancestor folders in the search result headers should be clickable as a shortcut to change the search folder.
 * Find Window: The search and replace text fields should be `NSComboBox` instances and `OakPasteboardSelector` should be retired. The only advantage that this class has (over the regular history menu) is that the user can delete items from the list.
 * File Browser: Support for tags instead of just one label color.
-* When using a bundle item key equivalent the Bundles menu should flash. [Relevant code](https://github.com/textmate/textmate/blob/master/Applications/TextMate/src/OakMainMenu.mm#L71).
+* When pressing a key equivalent that triggers a bundle item the _Bundles_ menu should flash. [Relevant code](https://github.com/textmate/textmate/blob/master/Applications/TextMate/src/OakMainMenu.mm#L71).
 * Our implementation of `- moveSelectedRowByOffset:extendingSelection:` does not correctly extend the selection. Try e.g. shift page up/down in a dialog that uses this code. This is because it only adds a single index to the selection, rather than a range. I don’t think we can replicate proper behavior because we do not know where the search is anchored, but we can definitely do better than now.
 * If the user sets a file type for a document we should disable the first line sniffing. [Relevant code](https://github.com/textmate/textmate/blob/master/Frameworks/document/src/OakDocument.mm#L1036).
 * The dialog shown via _Show Find History_ should support multi-select. When multiple items are selected, we should search for any of the items, similar to how using ⌘E with multiple selections puts a regex on the find clipboard.
