@@ -15,7 +15,7 @@ The following is a quick list of issues that should be doable without too much f
 * Our handling of `kSelectionExtendToWordOrTypingPair` does not account for identical typing pairs (like quotes). This could likely be done by looking if left/right of the typing pair is whitespace, and/or which side of the typing pair has the “deepest” scope (similar to _Select Scope_).
 * File Browser: When renaming an item with hidden extension but using escape to abort the rename, the row value is not updated to show the display name (without extension).
 * There is a `volume::settings` that reads from user defaults. This should be changed to use the `settings_t` system (i.e. `.tm_properties`), ideally with “migration code” for anyone who has disabled extended attributes for a volume.
-* Improve visualization of search results in the HTML output windows (there might be API for this).
+* Improve visualization of search results in the HTML output windows (presumably `NSTextFinder` can be used for this).
 * Ability to “star” clipboard items. This would be a per-item property. The star would be set/unset in the clipboard history window where there is already a (disabled) source called “Starred”. Setting/unsetting the star would be done by clicking a per-row ★ or ☆.
 
 An older item (still somewhat relevant):
