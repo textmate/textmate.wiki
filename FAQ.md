@@ -93,7 +93,7 @@ In the file browser, single-clicking the icon will open the file.
 
 If you think the click-target is too small, you can enable the single-click behavior for the text instead. Simply run the following in a terminal:
 
-    defaults write com.macromates.TextMate.preview fileBrowserSingleClickToOpen -bool true
+    defaults write com.macromates.TextMate fileBrowserSingleClickToOpen -bool true
 
 If you wish to select items, you must either click to the left of the text, or hold down command (<kbd>⌘</kbd>) when clicking the item’s text.
 
@@ -110,11 +110,11 @@ For standard bundles you should install via Preferences → Bundles.
 
 Third party bundles can be double-clicked which installs them in:
 
-	~/Library/Application Support/Avian/Pristine Copy/Bundles
+	~/Library/Application Support/Pristine Copy/Bundles
 
 If you wish to edit the bundles and share your changes you should install (`git clone`) them to:
 
-	~/Library/Application Support/Avian/Bundles
+	~/Library/Application Support/Bundles
 
 This way, TextMate won’t create delta files (which aren’t useful for sharing).
 
