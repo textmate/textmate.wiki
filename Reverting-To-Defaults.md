@@ -1,9 +1,8 @@
 Many problems can be solved by reverting to default settings. To do so, quit TextMate, then remove the following files and folders:
 
- 1. `~/Library/Application Support/Avian`
  1. `~/Library/Application Support/TextMate`
  1. `~/Library/Caches/com.macromates.TextMate/BundlesIndex.binary`
- 1. `~/Library/Preferences/com.macromates.TextMate.preview.plist`
+ 1. `~/Library/Preferences/com.macromates.TextMate.plist`
  1. `~/.tm_properties`
 
 **Note:** Not all of these files/folders may exist, and any potential customizations will be lost.
