@@ -4,15 +4,15 @@ You can change these with the [`defaults`](http://developer.apple.com/documentat
 
 - **Set a key:**
 
-		defaults write com.macromates.TextMate.preview «key» «value»
+		defaults write com.macromates.TextMate «key» «value»
 
 - **Reset a key to its default:**
 
-		defaults delete com.macromates.TextMate.preview «key»
+		defaults delete com.macromates.TextMate «key»
 
 - **Read a key’s value:**
 
-		defaults read com.macromates.TextMate.preview «key»
+		defaults read com.macromates.TextMate «key»
 
 
 ## Settings
@@ -54,7 +54,7 @@ If you don’t want these files, you can disable the use of extended attributes.
 
 **Example:** If we wanted to disable extended attributes for files under `/net/`:
 
-    defaults write com.macromates.TextMate.preview volumeSettings '{ "/net/" = { extendedAttributes = 0; }; }'
+    defaults write com.macromates.TextMate volumeSettings '{ "/net/" = { extendedAttributes = 0; }; }'
 
 
 ## Controlling Font Smoothing
@@ -65,7 +65,7 @@ For this reason, TextMate disables font smoothing for dark themes on high-DPI di
 
 You can control the behavior with:
 
-	defaults write com.macromates.TextMate.preview fontSmoothing «value»
+	defaults write com.macromates.TextMate fontSmoothing «value»
 
 Here `«value»` can be:
 
@@ -76,7 +76,7 @@ Here `«value»` can be:
 
 If you wish to restore the default value (`3`) it’s better to run the following, rather than explicitly setting the value to `3`:
 
-	defaults delete com.macromates.TextMate.preview fontSmoothing
+	defaults delete com.macromates.TextMate fontSmoothing
 
 
 # Keybindings
