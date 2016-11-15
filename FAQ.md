@@ -110,11 +110,11 @@ For standard bundles you should install via Preferences → Bundles.
 
 Third party bundles can be double-clicked which installs them in:
 
-	~/Library/Application Support/Pristine Copy/Bundles
+	~/Library/Application Support/TextMate/Pristine Copy/Bundles
 
 If you wish to edit the bundles and share your changes you should install (`git clone`) them to:
 
-	~/Library/Application Support/Bundles
+	~/Library/Application Support/TextMate/Bundles
 
 This way, TextMate won’t create delta files (which aren’t useful for sharing).
 
