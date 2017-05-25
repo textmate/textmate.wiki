@@ -42,6 +42,14 @@ You can change these with the [`defaults`](http://developer.apple.com/documentat
 
 For the integer and float keys, you **must** use `-float` or `-integer` when setting the value.
 
+## macOS Settings
+
+These are settings that macOS uses to trigger some features on a per-app basis and can be used to enable or disable the feature in TextMate.
+
+| Key           | Description  | Type  |
+| ------------- | ------------ | ----- |
+| `NSAutomaticPeriodSubstitutionEnabled`             | Allows using double-space to end a sentence and add a period, disabled by default. | boolean |
+
 ## Disabling Extended Attributes
 
 TextMate use extended attributes to store caret position, etc.
