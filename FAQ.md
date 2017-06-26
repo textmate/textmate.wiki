@@ -155,13 +155,7 @@ Duplicate Line is implemented as a command. Currently, commands aren’t support
 
 *Use this method to migrate your personally created bundles. To install **other** bundles, check `Preferences → Bundles`.*
 
-Your TextMate 1.x bundles will be in:
-
-    ~/Library/Application Support/TextMate/Bundles
-
-To migrate these to TextMate 2.x, move these to:
-
-    ~/Library/Application Support/Avian/Bundles
+Beta versions of TextMate required you to move your personal bundles into an `Avian`-bundle directory. This is [no longer deemed necessary](https://github.com/textmate/textmate/commit/3a8f524803b56cfa3791e605356e8a31fb8b5072), since there is no longer a reason to open TextMate 1.x.
 
 **Note:**
 
