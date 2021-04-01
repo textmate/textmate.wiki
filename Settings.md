@@ -1,5 +1,3 @@
-# Settings
-
 ## I/O
 
 - `binary` — If set for a file, file browser will open it with external program when double clicked. Mainly makes sense when targetting specific globs.
