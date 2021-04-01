@@ -5,6 +5,7 @@
 - `fileType` — The file type given as scope, e.g. text.plain.
 - `useBOM` — Used during save to add BOM (for those who insist on putting BOMs in their UTF-8 files).
 - `lineEndings` — Used during save to specify the line endings to use, value should be "\n" or "\r\n".
+- `atomicSave` - See below for possible values and explaination.
 
 
 ## Display
@@ -82,3 +83,23 @@ nl → Dutch
 sv → Swedish  
 ru → Russian  
 pl_PL → Polish (Poland)
+
+----
+
+### Atomic Saving - `atomicSave` Values
+
+TextMate has been using `exchangedata` for atomic saving. This API allows writing an updated file to a new location and then swap the data part atomically with the old file’s. This ensures that the saved file is never in a partially written state, it preserves all file metadata (of which there is a lot), it preserves the file’s inode, so any potential hardlinks are not broken, etc.
+
+Unfortunately APFS, the new default file system for macOS, does not support `exchangedata`.
+
+TextMate falls back on `rename` when `exchangedata` is unavailable.
+
+This require that all metadata of the old file be copied to the new one, but there is no way to preserve the inode, so hardlinks will break, furthermore, as this is effectively a completely new file, the date of its parent diretory will be updated. Some software will monitor directories for new files and do a rescan each time the directory is updated, which previously would only be when files were created or deleted, but now each save may also trigger such rescan.
+
+For this reason, there is a new setting to control when and how TextMate should use atomic saving. It can be controlled by setting `atomicSave` in `.tm_properties` to one of the following values:
+
+- `always`: Using `NSFileManager` API (so no inode preservation even on HFS+).
+- `externalVolumes`: Disable atomic saving only for internal disks.
+- `remoteVolumes`: This is the default, uses atomic saving only for remote drives (e.g. network mounts).
+- `never`: Never use atomic saving.
+- `legacy`: This will use `exchangedata` when available and fallback on `rename`. This option will be removed in the future.
