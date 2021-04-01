@@ -10,8 +10,6 @@
 
 ## Display
 
-- `theme` — UUID of theme
-- `fontName`, `fontSize` — Name and size of font, e.g. Menlo and 13.
 - `showInvisibles` — Sets the initial value. Can also be changed via View menu.
 - `softTabs`, `tabSize`
 - `spellChecking`, `spellingLanguage` — Enable/disable spelling and set language. (See below for `spellingLanguage` values.)
