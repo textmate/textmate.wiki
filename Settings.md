@@ -6,6 +6,7 @@
 - `useBOM` — Used during save to add BOM (for those who insist on putting BOMs in their UTF-8 files).
 - `lineEndings` — Used during save to specify the line endings to use, value should be "\n" or "\r\n".
 - `atomicSave` - See below for possible values and explaination.
+- `disableExtendedAttributes` - Disable extended attributes when saving files.
 
 
 ## Display
@@ -19,6 +20,8 @@
 
 - `projectDirectory` — the project directory, generally set to $CWD in a .tm_properties file at the root of the project. This affects `TM_PROJECT_DIRECTORY` and default folder for ⇧⌘F.
 - `windowTitle` — override the window title. The default is `$TM_DISPLAYNAME` but could e.g. be changed to `$TM_FILEPATH`. Should add a `$TM_SCM_BRANCH`.
+- `excludeSCMDeleted` - Set to `true` to hide the “ghost” items that appear after deleting a file on disk which is still tracked by your version control system.
+- `tabTitle` - Set the title of tabs (defaults to $TM_DISPLAYNAME)
 
 
 ## Other
