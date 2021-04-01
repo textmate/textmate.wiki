@@ -17,6 +17,8 @@ While TextMate is under development, things will generally be documented first i
 *   [[FAQ]]
 *   [[Reverting to Defaults]]
 *   [[Enable Logging]]
+*   [[Settings]]
+	Values usable in `.tm_properties` files
 
 ## Contributing
 *   [[Hacking on the Code]]
