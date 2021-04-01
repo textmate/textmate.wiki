@@ -1,3 +1,5 @@
+# Settings
+
 ## I/O
 
 - `binary` — If set for a file, file browser will open it with external program when double clicked. Mainly makes sense when targetting specific globs.
@@ -39,6 +41,8 @@ The file browser, if it has a file, checks that file against the first key with 
 
 The default include key is * (so no hidden files, although see the default `.tm_properties` which include `.htaccess` and `.tm_properties`). The default exclude key is the empty string (nothing matches).
 
+##### Exclude Keys
+
 - `exclude`
 - `excludeFiles`
 - `excludeDirectories`
@@ -48,6 +52,7 @@ The default include key is * (so no hidden files, although see the default `.tm_
 - `excludeFilesInBrowser`
 - `excludeDirectoriesInBrowser`
 
+##### Include Keys
 
 - `include`
 - `includeFiles`
